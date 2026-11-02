@@ -1,10 +1,10 @@
 class SlateCli < Formula
   desc "Command-line client for Slate (slatetodo.com)"
   homepage "https://github.com/wprodev/slate-todo-cli"
-  url "https://cli.slatetodo.com/download/releases/0.5.0/slate-cli-0.5.0.tar.gz"
-  sha256 "9c9627b824b9f332ad55da1ef35042031e213f2ed3c7e3ca5153684245067e43"
+  url "https://cli.slatetodo.com/download/releases/0.6.0/slate-cli-0.6.0.tar.gz"
+  sha256 "1a49542adb908d2eab6115e0edb092d13d4f9c8e630ca461ced256e571b7f67a"
   license "MIT"
-  version "0.5.0"
+  version "0.6.0"
 
   depends_on "node"
 
